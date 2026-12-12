@@ -1,33 +1,22 @@
-# M-05
-
-[Link to M05-Assignment | OWASP Top 10 Code Fix](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M05/SDEV-245_M05-Assignment-OWASP-Top-10-Code-Fix.md)
-
-
-## Module 5: Learning Materials
+# Module 7: Learning Materials
 
 **Required Content**
 
-### Read
 
-- [x] Webpage: [OWASP Top Ten](https://owasp.org/www-project-top-ten/)
-    -   Make sure to read each application security risk
-- [x] Webpage: [What is a cyberattack?](https://www.ibm.com/think/topics/cyber-attack)
-- [x] Webpage: [What is application security (AppSec)?](https://www.ibm.com/think/topics/application-security)
-- [x] Webpage: [The Art of Secure Coding](https://www.appsecengineer.com/blog/the-art-of-secure-coding)
-- [x] Webpage: [How to implement access control: step by step](https://workos.com/blog/how-to-implement-access-control)
-- [x] Webpage: [Top 10 Secure Coding Practices](https://wiki.sei.cmu.edu/confluence/display/seccode/Top+10+Secure+Coding+Practices "Link")
-- [x] Webpage: [Source Code Analysis Tools](https://owasp.org/www-community/Source_Code_Analysis_Tools "Link")
+*Read*
 
-- [x] Webpage: [Dynamic Code Analysis Tools](https://verpex.com/blog/website-tips/dynamic-code-analysis-tools "Link")
-- [x] Webpage: [Binary Code Scanners](https://www.nist.gov/itl/ssd/software-quality-group/binary-code-scanners "Link")
+ - [ ] Webpage: [Type Safety in Programming Languages](https://www.baeldung.com/cs/type-safety-programming)
+ - [ ] Webpage: [Type safety](https://en.wikipedia.org/wiki/Type_safety)
+ - [ ] Webpage: [The Ultimate Guide to Error Handling in Python](https://blog.miguelgrinberg.com/post/the-ultimate-guide-to-error-handling-in-python)
+ - [ ] Webpage: [8. Errors and Exceptions](https://docs.python.org/3/tutorial/errors.html)
+ - [ ] Webpage: [9 Best Practices to Handle Exceptions in Java](https://stackify.com/best-practices-exceptions-java/)
+ - [ ] Webpage: [What is software testing?](https://www.ibm.com/topics/software-testing "Link")
+ - [ ] Webpage: [Different environments in a software development team](https://medium.com/@Jia_Le_Yeoh/what-are-the-different-environments-in-a-software-development-team-3c94381bb496 "Link")
+ - [ ] Webpage: [What Is The Difference Between SIT Vs UAT Testing?](https://www.softwaretestinghelp.com/sit-vs-uat/ "Link")  
+    [](https://deepsource.com/blog/exponential-cost-of-fixing-bugs "Link")
+ - [ ] Webpage: [What is TDD?](https://www.agilealliance.org/glossary/tdd "Link")
 
-### Watch
+*Watch*
 
-- [x] Youtube: [CVE and CVSS explained | Security Detail](https://youtu.be/oSyEGkX6sX0?si=fyPatmzsMKJv2RZX) [length: 3:44]
-- [x] Youtube: [What is Common Weakness Enumeration (CWE)?](https://youtu.be/GJNaEpv3Ok0?si=FGc23AljGYCLODjG) [length: 2:33]
-- [x] Youtube: [OWASP Top 10 2021 - The List and How You Should Use It](https://youtu.be/hryt-rCLJUA?si=CUbkq4sfzJeGveVT) [length: 8:50]
-
-## **Extra Content**
-- [x] Webpage: [Common Weakness Enumeration](https://cwe.mitre.org/ "Link")
-- [x] Webpage: [Common Vulnerabilities and Exposures](https://www.cve.org/ "Link")
-- [x] Webpage: [Secure coding development guidelines](https://docs.gitlab.com/development/secure_coding_guidelines/ "Link")
+ - [ ] Youtube: [Unit Tests and Test Doubles like Mocks, Stubs & Fakes](https://www.youtube.com/watch?v=NPp2pvhGbkM) [length: 11:27]
+ - [ ] Youtube: [Agile in Practice: Test Driven Development](https://youtu.be/uGaNkTahrIw) [length: 3:32]
