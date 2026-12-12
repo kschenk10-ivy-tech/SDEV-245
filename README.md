@@ -2,7 +2,7 @@
 SDEV-245 | M07
 
 
-[Link to M07-Assignment | Code Fix](./)
+*[Link to M07 Assignment | Write and Secure Input Handling](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/43c2c71a001fd5a61fbe435f2353a460a7685cbc/M07/SDEV-245_M07-Assignment-Notes.md)*
 
 
 ## Module 7: Learning Materials
