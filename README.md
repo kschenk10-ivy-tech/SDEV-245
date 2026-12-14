@@ -1,12 +1,17 @@
 
 **SDEV-245 | M07**
 
-# Module 7: Learning Materials
+## Module 7: Assignment: *Write and Secure Input Handling*
 
-**Required Content**
+- [Link to View .pdf File](./)
+ 
+---
 
+### Learning Materials
 
-*Read*
+*Required Content*
+
+**Read**
 
  - [x] Webpage: [Type Safety in Programming Languages](https://www.baeldung.com/cs/type-safety-programming)
  - [x] Webpage: [Type safety](https://en.wikipedia.org/wiki/Type_safety)
@@ -27,9 +32,10 @@
 
 ---
 
-## **Additional Research**
 
-### Dev Tools
+**Additional Research**
+
+## Dev Tools
 
 #### Browser-Based Compilers & Editors
 > *Browser-based compilers and editors let you write, run, and test code right in your web browser with zero local setup.*
