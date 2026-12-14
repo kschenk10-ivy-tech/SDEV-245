@@ -27,11 +27,11 @@
 
 ---
 
-**Additional Research**
+## **Additional Research**
 
-## Dev Tools
+### Dev Tools
 
-### Browser-Based Compilers & Editors
+#### Browser-Based Compilers & Editors
 > *Browser-based compilers and editors let you write, run, and test code right in your web browser with zero local setup.*
 
 
@@ -44,8 +44,10 @@ https://pythononline.net/
 Regex
 https://regex101.com/
 
+---
 
-**References**
+
+## References
 
 Boyle, J. A. May 20, 2018. *Uninitialized behavior in Java (and thoughts for other programming languages).* Medium. https://medium.com/@joeb3219/uninitialized-behavior-in-java-and-thoughts-for-other-programming-languages-ec35bab21533
 
