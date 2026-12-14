@@ -258,4 +258,36 @@ validate_filename(filename_input)
 The corrected regex requires a non-empty basename made of safe filename characters, followed by a literal dot and one of the allowed extensions. It rejects whitespace-only names and path separators, reducing path traversal and invalid filename risks.
 
 
+---
+
+## JUST ROUGH DRAFT AND NOTES BELOW THIS POINT
+
+
+# NOTES
+## Rex Eats Regular Expressions for Breakfast
+> Some people, when confronted with a problem, think “I know, I’ll use regular expressions.” Now they have two problems.  
+-- [Jamie Zawinski](http://www.jwz.org/) in comp.lang.emacs (or [somewhere else](http://regex.info/blog/2006-09-15/247)).
+
+
+*Rex Eats Regular Expressions for Breakfast* is the tagline and opening header for RexEgg, a detailed online tutorial and reference guide that takes readers from basic regular expression patterns to advanced regex techniques
+
+
+---
+
+## Summary Sheet for PART B
+> MAKE A RESEARCH PLAN, Start a .doc for references
+
+| # | Context | Regex in code | Core error(s) | Corrected regex |
+|---|---|---|---|---|
+| 1 | Java URL | `https?://.+` | `.+` matches spaces → over-matches past the URL | `https?://\S+` |
+| 2 | Java ZIP | `^\d{5}(\d{4})?$` | Optional 4-digit group lacks the `-`; rejects `12345-6789`, accepts `123456789` | `^\d{5}(-\d{4})?$` |
+| 3 | HTML phone | `[0-9]{4}` / `\d{3}` / `\D{4}` | Field 1 should be 3 digits; field 3 uses non-digits `\D`; `\d` not portable in HTML patterns | `[0-9]{3}` / `[0-9]{3}` / `[0-9]{4}` |
+| 4 | Python date | `^(1[1-9]\|1[0-2])/(0[1-9][12][0-9]\|3[01])/\w{4}$` | Month accepts 13–19, misses 01–09; day branch is 4 chars; `\w` year allows letters/underscore | `^(0[1-9]\|1[0-2])/(0[1-9]\|[12][0-9]\|3[01])/[0-9]{4}$` |
+| 5 | Python filename | `^[\s]+\.(java,py,cs,txt)$` | `[\s]+` = whitespace base; literal commas instead of alternation; no real name/ext structure | `^[\w.-]+\.(java\|py\|cs\|txt)$` |
+
+---
+
+
+
+---
 > Written with [StackEdit](https://stackedit.io/).
