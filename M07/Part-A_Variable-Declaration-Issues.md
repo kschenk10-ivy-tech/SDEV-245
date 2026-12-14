@@ -1,3 +1,6 @@
+# Module 7: Assignment: *Write and Secure Input Handling*
+
+
 # Part A - Variable declaration/usage issues
 
 ## A1. Java - undeclared variable `z`
@@ -219,5 +222,61 @@ Console.WriteLine("The incremented value is: " + number);
 `checked` forces an `OverflowException` instead of silently wrapping. Using `long` avoids overflow for this specific calculation.
 
 ---
+
+# NOTHING MORE TO SEE HERE EXCEPT A MESS FROM HERE TO THE END
+
+### Part A:
+1. Java
+Original Code
+```java
+public class Exercise1 {
+    public static void main(String[] args) {
+        z = 24;
+        System.out.println("The value of z is: " + z);
+    }
+}
+```
+## Compiler Returns:
+
+```text
+Main.java:1: error: class Exercise1 is public, should be declared in a file named Exercise1.java
+public class Exercise1 {
+       ^
+
+Main.java:5: error: cannot find symbol
+      z = 24;
+      ^
+  symbol:   variable z
+  location: class Exercise1
+
+Main.java:6: error: cannot find symbol
+      System.out.println("The value of z is: " + z);
+                                                 ^
+  symbol:   variable z
+  location: class Exercise1
+```
+
+## Error Research and Identification
+This is a compile-time error. Because Java is a statically typed language, the compiler strictly enforces that every variable must be defined and given a value before it can be read (Learning Actors, 2017). 
+
+Referencing undeclared/uninitialized identifiers is dangerous becasue assigning to an undeclared name unintentionally creates a global variable (Diwesh, 2026). Writing to an undeclared variable can accidentally create state that is visible to and modifiable because without a declaration, the compiler cannot enforce the type. 
+
+An unexpected global state can lead to data tampering and hard-to-trace behavior (Boyle, 2018). In Java, all executable code must live inside a class, so the file should be saved as Exercise1.java (Boyle, 2018; Varsity Tutors, 2026).
+The errors identified in the console log are compile-time errors, meaning they are detected by the Java compiler before the program can execute. Although the compiler reports three errors, they originate from two underlying programming mistakes: an incorrect source file name and an undeclared variable (Cite 1). 
+
+Java is a statically typed programming language, meaning variables must have a type that can be determined at compile time. Local variables must be declared and initialized before their values can be read (Learning Actors, 2017; Oracle Corporation, 2026).
+
+The variable `z` is assigned a value of `24` without first being declared. Consequently, the compiler cannot resolve the identifier `z` or determine its data type. This results in two `cannot find symbol` errors: one during the attempted assignment and another when the variable is referenced in the `System.out.println()` statement.
+
+Unlike some programming languages that permit the implicit creation of global variables, Java rejects references to undeclared variables at compile time. This restriction promotes type safety, predictable variable scope, and reliable program behavior. Unintended shared state and improper initialization can otherwise contribute to unexpected data modification and difficult-to-trace programming errors (Boyle, 2018).
+
+The remaining compilation error occurs because the source file is named `Main.java`, while the public class is named `Exercise1`. Java requires a public top-level class to be declared in a source file whose name exactly matches the class name, including capitalization. Therefore, the source file must be renamed `Exercise1.java` (Diwesh, 2026; Varsity Tutors, 2026)
+
+---
+
+
+----
+
+
 
 > Written with [StackEdit](https://stackedit.io/).
