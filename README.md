@@ -29,6 +29,11 @@
 
 **Additional Research**
 
+## Dev Tools
+
+### Browser-Based Compilers & Editors
+> *Browser-based compilers and editors let you write, run, and test code right in your web browser with zero local setup.*
+
 
 Java IDE
 https://www.online-java.com/
@@ -38,3 +43,21 @@ https://pythononline.net/
 
 Regex
 https://regex101.com/
+
+
+**References**
+
+Boyle, J. A. May 20, 2018. *Uninitialized behavior in Java (and thoughts for other programming languages).* Medium. https://medium.com/@joeb3219/uninitialized-behavior-in-java-and-thoughts-for-other-programming-languages-ec35bab21533
+
+Diwesh, D. February 7, 2026. *How Java’s file structure works: Public classes and main().* Medium. https://medium.com/@aobreoy/how-javas-file-structure-works-public-classes-and-main-ba68f92fa975
+
+Kohlberg, M. October 13, 2023. *Type safety in software development.* DEV Community. https://dev.to/encore/an-ode-to-type-safety-in-software-development-4g9i
+
+Laskowska, S. December 10, 2026. *TypeScript is not your friend: The illusion of safety.* DEV Community. https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58
+
+Learning Actors. June 26, 2017. *50 common Java errors and how to avoid them (part 1).* https://learningactors.com/50-common-java-errors-and-how-to-avoid-them-part-1/
+
+Oracle Corporation. 2026. *Java documentation.* https://docs.oracle.com/en/java/
+
+Varsity Tutors. 2026. *Organizing classes & files: Organize code into multiple classes and files.* https://www.varsitytutors.com/learner/subjects/java/lessons/organizing-classes-and-files
+
