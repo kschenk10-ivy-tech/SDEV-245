@@ -29,18 +29,12 @@
 
 **Additional Research**
 
-*Sources*
 
-Boyle, J. A. May 20, 2018. *Uninitialized Behavior in Java (and Thoughts for Other Programming Languages).* Medium. https://medium.com/@joeb3219/uninitialized-behavior-in-java-and-thoughts-for-other-programming-languages-ec35bab21533
+Java IDE
+https://www.online-java.com/
 
-Diwesh, D. February 7, 2026. *How Java's File Structure Works: Public Classes and Main().* Medium. https://medium.com/@aobreoy/how-javas-file-structure-works-public-classes-and-main-ba68f92fa975
+Python compiler, editor, and IDE.
+https://pythononline.net/
 
-Kohlberg, M. October 13, 2023. *Type Safety in Software Development.* DEV Community. https://dev.to/encore/an-ode-to-type-safety-in-software-development-4g9i
-
-Laskowska, S. December 10, 2026. *TypeScript Is Not Your Friend: The Illusion of Safety.* DEV Community. https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58
-
-Learning Actors. June 26, 2017. *50 Common Java Errors and How to Avoid Them (Part 1).* https://learningactors.com/50-common-java-errors-and-how-to-avoid-them-part-1/
-
-Oracle Corporation. 2026. *Java Documentation.* https://docs.oracle.com/en/java/
-
-Varsity Tutors. 2026. *Organizing Classes & Files: Organize Code Into Multiple Classes and Files.* https://www.varsitytutors.com/learner/subjects/java/lessons/organizing-classes-and-files
+Regex
+https://regex101.com/
