@@ -1,15 +1,21 @@
+*SDEV-245 | M07*
 
-**SDEV-245 | M07**
+# M07 Assignment: *Write and Secure Input Handling*
 
-## Module 7: Assignment: *Write and Secure Input Handling*
 
-- [Link to View .pdf File](./)
- 
----
+<!-- TOC start -->
+**Table of Contents:**
+  - [Dev Tools](#dev-tools)
+     * [Books](#books)
+     * [Browser-Based Compilers & Editors](#browser-based-compilers--editors)
 
-### Learning Materials
+- [References](#references)
+<!-- TOC end -->
 
-*Required Content*
+## Learning Materials
+
+*Module 07
+Required Content:*
 
 **Read**
 
@@ -24,51 +30,65 @@
     [](https://deepsource.com/blog/exponential-cost-of-fixing-bugs "Link")
  - [x] Webpage: [What is TDD?](https://www.agilealliance.org/glossary/tdd "Link")
 
-*Watch*
+
+**Watch**
 
  - [x] Youtube: [Unit Tests and Test Doubles like Mocks, Stubs & Fakes](https://www.youtube.com/watch?v=NPp2pvhGbkM) [length: 11:27]
  - [x] Youtube: [Agile in Practice: Test Driven Development](https://youtu.be/uGaNkTahrIw) [length: 3:32]
 
 
----
 
+## Dev Tools: Research, Notes, Etc.
 
-**Additional Research**
+### Browser-Based Compilers & Editors
 
-## Dev Tools
-
-#### Browser-Based Compilers & Editors
 > *Browser-based compilers and editors let you write, run, and test code right in your web browser with zero local setup.*
 
+ - [Java IDE](https://www.online-java.com/)
+ - [Mermaid Editor](https://mermaid.live/edit)
+ - [Python Compiler, Editor, & IDE](https://pythononline.net/)
+ - [Regex](https://regex101.com/)
+ - [Regex Debugger](https://docs.regex101.com/application/regex101-pro/regex-debugger/)
 
-Java IDE
-https://www.online-java.com/
 
-Python compiler, editor, and IDE.
-https://pythononline.net/
+## Books
 
-Regex
-https://regex101.com/
+- [*Regular Expressions: The Complete Tutorial* by: Jan Goyvaerts](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/d516c36d67121fbd4db0e301599becd328a5feb5/Books/Regular%20Expressions%20The%20Complete%20Tutorial%20by%20Jan%20Goyvaerts/Book-by-Jan-Goyvaerts_Regular-Expressions-Tutorial.pdf)
+
+- [*The Bastards Book of Regular Expressions* by: Dan Nguyen](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/d516c36d67121fbd4db0e301599becd328a5feb5/Books/The%20Bastards%20Book%20of%20Regular%20Expressions%20by%20Dan%20Nguyen/bastards-regexes-sample.pdf)
+
+
+
+### Markdown Tools and Reference
+
+ - *GitHub Flavored Markdown*: [Markdown All in One Documentation](https://markdown-all-in-one.github.io/docs/guide/#github-flavored-markdown)
+
+- *A Universal Markdown TOC Generator:* [Markdown TOC Generator](https://bitdowntoc.derlin.ch)
 
 ---
 
+### **References:**
+Boyle, J. A. May 20, 2018. *Uninitialized Behavior in Java (and thoughts for other programming languages)*. Medium. https://medium.com/@joeb3219/uninitialized-behavior-in-java-and-thoughts-for-other-programming-languages-ec35bab21533
 
-## References
+Chris, K. May 15, 2023. *URL Regex Pattern – How To Write A Regular Expression For A Url*. freeCodeCamp. https://www.freecodecamp.org/news/how-to-write-a-regular-expression-for-a-url/
 
-Boyle, J. A. May 20, 2018. *Uninitialized behavior in Java (and thoughts for other programming languages).* Medium. https://medium.com/@joeb3219/uninitialized-behavior-in-java-and-thoughts-for-other-programming-languages-ec35bab21533
-
-Chris, K. May 15, 2023. URL Regex Pattern – How To Write A Regular Expression For A Url. freeCodeCamp. https://www.freecodecamp.org/news/how-to-write-a-regular-expression-for-a-url/
-
-Diwesh, D. February 7, 2026. *How Java’s file structure works: Public classes and main().* Medium. https://medium.com/@aobreoy/how-javas-file-structure-works-public-classes-and-main-ba68f92fa975
+Diwesh, D. February 7, 2026. *How Java’s file structure works: Public classes and `main()`*. Medium. https://medium.com/@aobreoy/how-javas-file-structure-works-public-classes-and-main-ba68f92fa975
 
 Google for Developers. July 23, 2025. *Python Regular Expressions*. Google for Developers. https://developers.google.com/edu/python/regular-expressions
 
-Kohlberg, M. October 13, 2023. *Type safety in software development.* DEV Community. https://dev.to/encore/an-ode-to-type-safety-in-software-development-4g9i
+Kohlberg, M. October 13, 2023. *Type safety in software development*. DEV Community. https://dev.to/encore/an-ode-to-type-safety-in-software-development-4g9i
 
-Laskowska, S. December 10, 2026. *TypeScript is not your friend: The illusion of safety.* DEV Community. https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58
+Laskowska, S. December 10, 2026. *TypeScript is not your friend: The illusion of safety*. DEV Community. https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58
 
-Learning Actors. June 26, 2017. *50 common Java errors and how to avoid them (part 1).* https://learningactors.com/50-common-java-errors-and-how-to-avoid-them-part-1/
+Learning Actors. June 26, 2017. *50 common Java errors and how to avoid them (part 1)*. https://learningactors.com/50-common-java-errors-and-how-to-avoid-them-part-1/
 
-Oracle Corporation. 2026. *Java documentation.* https://docs.oracle.com/en/java/
+Oracle Corporation. 2026. *Java Documentation*. https://docs.oracle.com/en/java/
 
-Varsity Tutors. 2026. *Organizing classes & files: Organize code into multiple classes and files.* https://www.varsitytutors.com/learner/subjects/java/lessons/organizing-classes-and-files
+Varsity Tutors. 2026. *Organizing classes & files: Organize code into multiple classes and files*. https://www.varsitytutors.com/learner/subjects/java/lessons/organizing-classes-and-files
+
+<!-- TOC start -->
+- [Dev Tools](#dev-tools)
+   * [Books](#books)
+   * [Browser-Based Compilers & Editors](#browser-based-compilers--editors)
+- [References](#references)
+<!-- TOC end -->
