@@ -1,11 +1,11 @@
 # Module 7: Assignment: *Write and Secure Input Handling*
 
 
-# Part A - Variable declaration/usage issues
+## Part A - Variable declaration/usage issues
 
-## A1. Java - undeclared variable `z`
+### A1. Java - undeclared variable `z`
 
-**Incorrect usage:**  
+  
 ```java
 z = 24;
 ```
@@ -31,7 +31,7 @@ public class Exercise1 {
 
 ## A2. Java - wrong type for `y`
 
-**Incorrect usage:**
+
 ```java
 String y = 10;
 ```
@@ -126,7 +126,7 @@ for i in range(num_count):
 print("The sum of the numbers you entered is:", total)
 ```
 
-**Incorrect usage:**
+
 
 1. Python does not use `integer` or `float` declarations like:
    ```python
@@ -180,7 +180,7 @@ int number = int.MaxValue;
 number += 1;
 ```
 
-**Incorrect usage:**  
+  
 `number` is an `int`, and adding `1` to `int.MaxValue` overflows.
 
 By default, C# integer arithmetic is unchecked, so this wraps around to `int.MinValue`.

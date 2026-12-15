@@ -40,6 +40,7 @@ Required Content:*
 
 ## Dev Tools: Research, Notes, Etc.
 
+
 ### Browser-Based Compilers & Editors
 
 > *Browser-based compilers and editors let you write, run, and test code right in your web browser with zero local setup.*
@@ -51,19 +52,32 @@ Required Content:*
  - [Regex Debugger](https://docs.regex101.com/application/regex101-pro/regex-debugger/)
 
 
-## Books
+
+### Books
 
 - [*Regular Expressions: The Complete Tutorial* by: Jan Goyvaerts](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/d516c36d67121fbd4db0e301599becd328a5feb5/Books/Regular%20Expressions%20The%20Complete%20Tutorial%20by%20Jan%20Goyvaerts/Book-by-Jan-Goyvaerts_Regular-Expressions-Tutorial.pdf)
 
 - [*The Bastards Book of Regular Expressions* by: Dan Nguyen](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/d516c36d67121fbd4db0e301599becd328a5feb5/Books/The%20Bastards%20Book%20of%20Regular%20Expressions%20by%20Dan%20Nguyen/bastards-regexes-sample.pdf)
 
 
-
-### Markdown Tools and Reference
+## Markdown Tools and Reference
 
  - *GitHub Flavored Markdown*: [Markdown All in One Documentation](https://markdown-all-in-one.github.io/docs/guide/#github-flavored-markdown)
 
+- [A Complete List of GitHub Friendly Markdown Emoji](https://gist.github.com/rxaviers/7360908)
+
 - *A Universal Markdown TOC Generator:* [Markdown TOC Generator](https://bitdowntoc.derlin.ch)
+
+
+## Misc. Documentation
+
+- [*Code Documentation Best Practices* by: GitHub Docs](https://best-practice-and-impact.github.io/qa-of-code-guidance/code_documentation.html)
+
+- [*Basic Writing & Formatting Syntax* by: GitHub Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
+- [*What is code documentation?* from: IBM by: Rina Diane Caballar and Cole Stryker](https://www.ibm.com/think/topics/code-documentation)
+
+
 
 ---
 
