@@ -1,14 +1,23 @@
 **SDEV-245 | M08**
 
-- [Module 8: Assignment - Security Policy](./)
+<div align="center">
+    
+# Module 8 Final Project - Secret Scanner
 
-- [Module 8 Final Project - Secret Scanner](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final-Project/my_secret_scanner.py)
+[Link to: Module 8 Final Project - Secret Scanner](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final-Project/my_secret_scanner.py)
 
-# Module 8: Learning Materials
+<p align="center">
+    <img width="450" height="auto" src="https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final%20Project/Screenshots/py-scanner-screenshot.PNG?raw=true">
+    <img width="450" height="auto" src="https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final%20Project/Screenshots/py-scanner-screenshot-02.PNG?raw=true">
+</p>
+</div>
 
-**Required Content**
 
-## Read
+## Module 8: Learning Materials
+
+*Required Content*
+
+**Read**
 
 -   Webpage: [Secure SDLC](https://www.wiz.io/academy/secure-sdlc)
 -   Webpage: [Secure Software Development Lifecycle (SSDLC)](https://snyk.io/articles/secure-sdlc/)
@@ -18,7 +27,7 @@
 -   Webpage: [The ethics of creating secure software](https://www.csoonline.com/article/566249/the-ethics-of-creating-secure-software.html "Link")
 -   Webpage: [Ethical Issues in Cybersecurity](https://www.futureoftech.org/cybersecurity/4-ethical-issues-in-cybersecurity/ "Link")
 
-## Watch
+**Watch**
 
 -   Youtube: [Software Development Lifecycle in 9 minutes!](https://youtu.be/i-QyW8D3ei0?si=98mhcAdOdH_K5aAv) [length: 9:13]
 -   Youtube: [What makes a secure SDLC? | AppSec 101](https://youtu.be/MHhHrztQ-Cw?si=5T5GHaApYG2_ZBzf "Link") [length: 25:00]
