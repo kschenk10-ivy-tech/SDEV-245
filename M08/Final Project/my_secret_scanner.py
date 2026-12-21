@@ -1,11 +1,9 @@
-
 import argparse
 import logging
 import os
 import re
 import sys
 from pathlib import Path
-
 
 DEFAULT_REPORT = "Report-Findings.txt"
 
@@ -24,58 +22,57 @@ EXCLUDED_DIRS = {
     ".mypy_cache",
     "site-packages",
     "dist",
-    "build"
+    "build",
 }
 
 EXCLUDED_EXTENSIONS = {
-    ".exe", ".dll", ".so", ".dylib",
-    ".bin", ".dat", ".db", ".sqlite",
-    ".jpg", ".jpeg", ".png", ".gif",
-    ".ico", ".bmp", ".webp",
-    ".mp3", ".mp4", ".avi", ".mov",
-    ".pdf", ".zip", ".tar", ".gz",
-    ".7z", ".rar", ".pyc", ".class",
-    ".woff", ".woff2", ".ttf", ".otf"
+    ".exe",
+    ".dll",
+    ".so",
+    ".dylib",
+    ".bin",
+    ".dat",
+    ".db",
+    ".sqlite",
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".gif",
+    ".ico",
+    ".bmp",
+    ".webp",
+    ".mp3",
+    ".mp4",
+    ".avi",
+    ".mov",
+    ".pdf",
+    ".zip",
+    ".tar",
+    ".gz",
+    ".7z",
+    ".rar",
+    ".pyc",
+    ".class",
+    ".woff",
+    ".woff2",
+    ".ttf",
+    ".otf",
 }
 
 SECRET_PATTERNS = {
-    "AWS Access Key":
-        r"\bAKIA[0-9A-Z]{16}\b",
-
-    "Google API Key":
-        r"\bAIza[0-9A-Za-z\-_]{35}\b",
-
-    "GitHub Token":
-        r"\b(?:gh[pousr]_[A-Za-z0-9_]{20,255}|github_pat_[A-Za-z0-9_]{20,255})\b",
-
-    "Slack Token":
-        r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b",
-
-    "Generic API Key":
-        r"""(?i)\b(?:api[_-]?key|apikey)\s*[:=]\s*['"]?([A-Za-z0-9_\-]{16,})""",
-
-    "Password":
-        r"""(?i)\b(?:password|passwd|pwd)\s*[:=]\s*['"]([^'"]{4,})['"]""",
-
-    "Access Token":
-        r"""(?i)\b(?:access[_-]?token|auth[_-]?token)\s*[:=]\s*['"]?([A-Za-z0-9._\-]{16,})""",
-
-    "Bearer Token":
-        r"\bBearer\s+[A-Za-z0-9._\-]{16,}",
-
-    "Private Key":
-        r"-----BEGIN (?:RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----",
-
-    "JWT Token":
-        r"\beyJ[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{5,}\b",
-
-    "Stripe Secret Key":
-        r"\b(?:sk_live|rk_live)_[A-Za-z0-9]{20,}\b",
-
-    "Generic Secret":
-        r"""(?i)\b(?:secret|client_secret)\s*[:=]\s*['"]?([A-Za-z0-9_\-]{16,})"""
+    "AWS Access Key": r"\bAKIA[0-9A-Z]{16}\b",
+    "Google API Key": r"\bAIza[0-9A-Za-z\-_]{35}\b",
+    "GitHub Token": r"\b(?:gh[pousr]_[A-Za-z0-9_]{20,255}|github_pat_[A-Za-z0-9_]{20,255})\b",
+    "Slack Token": r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b",
+    "Generic API Key": r"""(?i)\b(?:api[_-]?key|apikey)\s*[:=]\s*['"]?([A-Za-z0-9_\-]{16,})""",
+    "Password": r"""(?i)\b(?:password|passwd|pwd)\s*[:=]\s*['"]([^'"]{4,})['"]""",
+    "Access Token": r"""(?i)\b(?:access[_-]?token|auth[_-]?token)\s*[:=]\s*['"]?([A-Za-z0-9._\-]{16,})""",
+    "Bearer Token": r"\bBearer\s+[A-Za-z0-9._\-]{16,}",
+    "Private Key": r"-----BEGIN (?:RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----",
+    "JWT Token": r"\beyJ[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{5,}\b",
+    "Stripe Secret Key": r"\b(?:sk_live|rk_live)_[A-Za-z0-9]{20,}\b",
+    "Generic Secret": r"""(?i)\b(?:secret|client_secret)\s*[:=]\s*['"]?([A-Za-z0-9_\-]{16,})""",
 }
-
 
 
 def configure_logging(verbose=True):
@@ -83,20 +80,15 @@ def configure_logging(verbose=True):
         level=logging.DEBUG if verbose else logging.INFO,
         format="%(asctime)s - %(levelname)s - %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
-        force=True
+        force=True,
     )
 
 
 logger = logging.getLogger("SecretScanner")
 
 
-
 def compile_patterns():
-    return {
-        name: re.compile(pattern)
-        for name, pattern in SECRET_PATTERNS.items()
-    }
-
+    return {name: re.compile(pattern) for name, pattern in SECRET_PATTERNS.items()}
 
 
 def should_skip_file(file_path):
@@ -123,7 +115,6 @@ def is_binary_file(file_path):
         return True
 
 
-
 def scan_file(file_path, patterns):
     findings = []
 
@@ -137,11 +128,7 @@ def scan_file(file_path, patterns):
     logger.debug("Scanning file: %s", file_path)
 
     try:
-        with file_path.open(
-            "r",
-            encoding="utf-8",
-            errors="replace"
-        ) as file:
+        with file_path.open("r", encoding="utf-8", errors="replace") as file:
 
             for line_number, line in enumerate(file, start=1):
 
@@ -149,18 +136,20 @@ def scan_file(file_path, patterns):
 
                     for match in pattern.finditer(line):
 
-                        findings.append({
-                            "filename": str(file_path),
-                            "line": line_number,
-                            "type": secret_type,
-                            "matched": match.group(0).strip()
-                        })
+                        findings.append(
+                            {
+                                "filename": str(file_path),
+                                "line": line_number,
+                                "type": secret_type,
+                                "matched": match.group(0).strip(),
+                            }
+                        )
 
                         logger.debug(
                             "Potential %s detected in %s:%d",
                             secret_type,
                             file_path,
-                            line_number
+                            line_number,
                         )
 
     except (OSError, UnicodeError) as error:
@@ -211,7 +200,6 @@ def mask_secret(secret):
     return secret[:4] + "*" * (len(secret) - 4)
 
 
-
 def generate_report(findings, show_secrets=False):
 
     lines = [
@@ -220,7 +208,7 @@ def generate_report(findings, show_secrets=False):
         "=" * 65,
         "",
         f"Total findings: {len(findings)}",
-        ""
+        "",
     ]
 
     if not findings:
@@ -233,13 +221,15 @@ def generate_report(findings, show_secrets=False):
         if not show_secrets:
             matched = mask_secret(matched)
 
-        lines.extend([
-            f"[{index}] Secret Type : {finding['type']}",
-            f"    Filename    : {finding['filename']}",
-            f"    Line Number : {finding['line']}",
-            f"    Matched     : {matched}",
-            "-" * 65
-        ])
+        lines.extend(
+            [
+                f"[{index}] Secret Type : {finding['type']}",
+                f"    Filename    : {finding['filename']}",
+                f"    Line Number : {finding['line']}",
+                f"    Matched     : {matched}",
+                "-" * 65,
+            ]
+        )
 
     return "\n".join(lines)
 
@@ -249,10 +239,7 @@ def save_report(report, output_path):
     try:
         output_path.parent.mkdir(parents=True, exist_ok=True)
 
-        output_path.write_text(
-            report,
-            encoding="utf-8"
-        )
+        output_path.write_text(report, encoding="utf-8")
 
         logger.info("Report saved: %s", output_path)
 
@@ -267,9 +254,7 @@ def get_scan_path(path_argument):
         return Path(path_argument).expanduser()
 
     if not sys.stdin.isatty():
-        raise ValueError(
-            "A scan path is required in non-interactive mode."
-        )
+        raise ValueError("A scan path is required in non-interactive mode.")
 
     print("\n=== SECRET SCANNER ===")
     path = input("Enter file or directory path to scan: ").strip()
@@ -283,9 +268,7 @@ def get_scan_path(path_argument):
 def confirm_secret_display():
 
     if not sys.stdin.isatty():
-        raise ValueError(
-            "--show-secrets requires an interactive confirmation."
-        )
+        raise ValueError("--show-secrets requires an interactive confirmation.")
 
     print("\nWARNING: This will display actual secret values.")
     answer = input("Are you sure? (y/N): ").strip().lower()
@@ -300,27 +283,24 @@ def main():
     )
 
     parser.add_argument(
-        "path",
-        nargs="?",
-        help="File or directory to scan. Prompts if omitted."
+        "path", nargs="?", help="File or directory to scan. Prompts if omitted."
     )
 
     parser.add_argument(
-        "-o", "--output",
+        "-o",
+        "--output",
         default=DEFAULT_REPORT,
-        help=f"Report output path (default: {DEFAULT_REPORT})"
+        help=f"Report output path (default: {DEFAULT_REPORT})",
     )
 
     parser.add_argument(
         "--show-secrets",
         action="store_true",
-        help="Display unredacted secrets after confirmation."
+        help="Display unredacted secrets after confirmation.",
     )
 
     parser.add_argument(
-        "--no-verbose",
-        action="store_true",
-        help="Disable DEBUG-level logging."
+        "--no-verbose", action="store_true", help="Disable DEBUG-level logging."
     )
 
     args = parser.parse_args()
@@ -363,11 +343,7 @@ def main():
             findings = scan_file(target, patterns)
 
         else:
-            findings = scan_directory(
-                target,
-                patterns,
-                output_path
-            )
+            findings = scan_directory(target, patterns, output_path)
 
         logger.info("Scan completed.")
         logger.info("Total findings: %d", len(findings))
@@ -384,9 +360,7 @@ def main():
         # 2 = Execution error
 
         if findings:
-            logger.warning(
-                "Potential secrets detected. Returning exit code 1."
-            )
+            logger.warning("Potential secrets detected. Returning exit code 1.")
             return 1
 
         logger.info("No potential secrets found.")
