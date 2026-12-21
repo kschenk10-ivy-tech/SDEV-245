@@ -1,5 +1,8 @@
-*SDEV-245 | M08*
+**SDEV-245 | M08**
 
+- [Module 8: Assignment - Security Policy](./)
+
+- [Module 8 Final Project - Secret Scanner](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final-Project/my_secret_scanner.py)
 
 # Module 8: Learning Materials
 
