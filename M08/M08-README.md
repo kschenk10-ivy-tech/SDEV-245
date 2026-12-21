@@ -1,7 +1,11 @@
 # `my_secret_scanner.py`  
 
 <p align="center">
-  <img width="300" src="https://apaskulin.github.io/waxtechnical/images/pup.jpg">
+  <img width="auto" height="auto" src="https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final%20Project/Screenshots/py-scanner-screenshot.PNG?raw=true">
+</p>
+
+<p align="center">
+  <img width="auto" height="auto" src="https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final%20Project/Screenshots/py-scanner-screenshot-02.PNG?raw=true">
 </p>
 
 ## Logic Overview
