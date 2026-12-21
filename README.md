@@ -4,7 +4,7 @@ SDEV-245 | M08
     
 # Module 8 Final Project - Secret Scanner
 
-[Link to: Module 8 Final Project - Secret Scanner](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/11febda2084a39affbb1bd651bb155ccf3a49430/M08/Final%20Project/my_secret_scanner.py)
+[Link to: `my_secret_scanner.py`](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/11febda2084a39affbb1bd651bb155ccf3a49430/M08/Final%20Project/my_secret_scanner.py)
 
 [Link to: Final Project `README.md`](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/M08-README.md)
 
