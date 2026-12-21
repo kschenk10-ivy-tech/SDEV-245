@@ -4,7 +4,7 @@
     
 # Module 8 Final Project - Secret Scanner
 
-[Link to: Module 8 Final Project - Secret Scanner](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final-Project/my_secret_scanner.py)
+[Link to: Module 8 Final Project - Secret Scanner](https://github.com/kschenk10-ivy-tech/SDEV-245/blob/11febda2084a39affbb1bd651bb155ccf3a49430/M08/Final%20Project/my_secret_scanner.py)
 
 <p align="center">
     <img width="450" height="auto" src="https://github.com/kschenk10-ivy-tech/SDEV-245/blob/main/M08/Final%20Project/Screenshots/py-scanner-screenshot.PNG?raw=true">
